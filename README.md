@@ -16,7 +16,9 @@ A Persian–English chess app with online two-player games, play against the com
 ### Aster Clinic | Brand identity concept
 *Self-initiated design exercise · Fictional client*
 
-A visual identity for a fictional clinic, with a logo, color palette, typography, and example applications. The exercise explores how a simple mark stays recognizable across a website, printed materials, and social graphics.
+A visual identity for a fictional clinic, built around a four-petal mark and a teal-and-ivory palette. The negative space in the mark forms a cross.
+
+![Aster Clinic brand study: four-petal logo and palette](concept-board.png)
 
 ## What I can help with
 
